@@ -1,0 +1,27 @@
+# Python Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook Cache
+.ipynb_checkpoints/
+
+# Environment Variables and API Keys
+.env
+.env.*
+!.env.example
+
+# VS Code Settings
+.vscode/
+
+# Operating System
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
